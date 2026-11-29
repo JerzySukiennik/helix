@@ -1,0 +1,9 @@
+.build/
+build/
+Helix.xcodeproj/
+Media/
+Niepotrzebne/
+iOS/Info.plist
+macOS/Info.plist
+.DS_Store
+*.xcuserstate

@@ -1,0 +1,1685 @@
+{
+  "features": [
+    {
+      "id": "active-noise-cancellation",
+      "title": "Active Noise Cancellation",
+      "category": "Listening modes",
+      "summary": "Electronically cancels outside noise. Apple says AirPods Pro 3 remove up to 2x more unwanted noise than AirPods Pro 2 (IEC 60268-24 test).",
+      "how": "iPhone: Control Center, touch and hold the volume control, tap Listening Mode (bottom left), choose Noise Cancellation. Or press and hold a stem if you assigned that action in Settings > [AirPods name] > Press and Hold AirPods.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Any paired iPhone, iPad or Mac. Apple's docs reviewed do not gate ANC behind a specific OS version.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Listening modes are supported on iOS 18 with AirPods Pro 2.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Apple's guide describes switching modes from the Mac menu bar and System Settings; no Intel exclusion is listed.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://support.apple.com/guide/airpods/switch-between-listening-modes-dev9812f5cc3/27/web/27"
+      ]
+    },
+    {
+      "id": "transparency-mode",
+      "title": "Transparency mode",
+      "category": "Listening modes",
+      "summary": "Lets outside sound through so you can hear your surroundings without taking the earbuds out. Customizable in Headphone Accommodations (amplification, balance, tone).",
+      "how": "Same as ANC: Control Center > touch and hold volume > Listening Mode > Transparency, or press and hold the stem if assigned. Customize: Settings > Accessibility > Audio & Visual > Headphone Accommodations > Transparency.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Any paired iPhone, iPad or Mac. Custom Transparency sliders depend on Headphone Accommodations.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Basic Transparency works on iOS 18; the customize sliders are covered by the accommodations entry.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Apple's guide lists Transparency Mode under Mac Accessibility > Audio; no Intel exclusion listed.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://support.apple.com/guide/airpods/use-and-customize-transparency-mode-dev966f5f818/27/web/27"
+      ]
+    },
+    {
+      "id": "adaptive-audio",
+      "title": "Adaptive Audio",
+      "category": "Listening modes",
+      "summary": "Blends ANC and Transparency automatically based on surrounding noise. A slider lets you move it toward more noise control or more transparency.",
+      "how": "Control Center > touch and hold volume > Listening Mode > Adaptive. Adjust by dragging the slider, or in Settings open the AirPods section (Adaptive Audio) on iPhone.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Pro 2 and later with latest firmware. Apple's support page lists it for AirPods Pro 2, Pro 3, AirPods 4 (ANC) and AirPods 5; the customize slider arrived with iOS 18 for Pro 2 per MacRumors.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Adaptive Audio arrived on Pro 2 with iOS 17 (9to5Mac); the customize slider is iOS 18 and XR runs iOS 18.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Apple's support page gives Mac steps (Control Center), but no macOS version or Intel detail is stated.",
+      "poland": "yes",
+      "sources": [
+        "https://9to5mac.com/2023/09/18/five-new-airpods-pro-2-features/",
+        "https://www.macrumors.com/2024/06/12/ios-18-adaptive-audio-options",
+        "https://support.apple.com/104979",
+        "https://support.apple.com/guide/airpods/switch-between-listening-modes-dev9812f5cc3/27/web/27"
+      ]
+    },
+    {
+      "id": "conversation-awareness",
+      "title": "Conversation Awareness",
+      "category": "Listening modes",
+      "summary": "When you start speaking, media volume drops and voices in front of you are enhanced; media pauses after a few seconds for spoken content. Press and hold the stem to end it manually.",
+      "how": "Settings > [AirPods name] > Conversation Awareness (tap Audio & Routing first if missing), or Control Center > touch and hold volume > Conversation Awareness.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "iOS 17 or later on iPhone for Pro 2 (9to5Mac); Apple's guide lists it for AirPods 4 (ANC), AirPods 5, Pro 2, Pro 3 and Max 2.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Introduced with iOS 17 for Pro 2 (9to5Mac), so iOS 18 includes it.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Apple's support page has Mac steps but no Mac OS version or Intel detail.",
+      "poland": "yes",
+      "sources": [
+        "https://9to5mac.com/2023/09/18/five-new-airpods-pro-2-features/",
+        "https://support.apple.com/104979",
+        "https://support.apple.com/guide/airpods/change-settings-for-airpods-or-airpods-pro-dev57e5b7e58/27/web/27",
+        "https://support.apple.com/guide/airpods/adjust-listening-mode-settings-dev6d977ff21/27/web/27"
+      ]
+    },
+    {
+      "id": "personalized-volume",
+      "title": "Personalized Volume",
+      "category": "Listening modes",
+      "summary": "Learns your listening habits and environment over time and adjusts media volume automatically.",
+      "how": "Settings > [AirPods name] (More Info or Audio & Routing if missing) > Personalized Volume. On Mac: System Settings > click AirPods in sidebar > Personalized Volume.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Pro 2 and later. Pro 3 page says it uses machine learning over time; exact minimum iOS for Pro 2 not stated in the pages opened.",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "MacRumors (2024) describes the setting as part of the iOS 18 Adaptive Audio controls, but no explicit iOS 18 introduction date was confirmed.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Mac steps are in Apple's support page; Intel not addressed.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/airpods-pro/",
+        "https://support.apple.com/104979",
+        "https://www.macrumors.com/2024/06/12/ios-18-adaptive-audio-options",
+        "https://support.apple.com/guide/airpods/adjust-listening-mode-settings-dev6d977ff21/27/web/27"
+      ]
+    },
+    {
+      "id": "loud-sound-reduction",
+      "title": "Loud Sound Reduction",
+      "category": "Listening modes",
+      "summary": "Automatically reduces harsh loud noise around you for more comfortable listening. Apple's guide says it is only offered in some countries and regions.",
+      "how": "Settings > [AirPods name] next to Personalized Volume, when shown (some countries only). Not available on Mac according to Apple's guide.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Pro 2, Pro 3 or AirPods Max 2 on iPhone or iPad, in some countries or regions. Minimum iOS not stated in pages opened.",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "Minimum iOS not confirmed; Apple's guide lists it for iPhone and iPad only.",
+      "intelMac_macOS26": "no",
+      "intelMac_note": "Apple's guide says it is available on iPhone or iPad only.",
+      "poland": "unverified",
+      "sources": [
+        "https://support.apple.com/guide/airpods/adjust-listening-mode-settings-dev6d977ff21/27/web/27",
+        "https://www.apple.com/airpods-pro/"
+      ]
+    },
+    {
+      "id": "noise-cancellation-one-airpod",
+      "title": "Noise cancellation in one AirPod",
+      "category": "Listening modes",
+      "summary": "Lets noise cancellation run in just one earbud. Apple's guide lists this for AirPods 4 (ANC), AirPods 5 and first-generation AirPods Pro, not for Pro 2 or Pro 3.",
+      "how": "iPhone: Settings > Accessibility > AirPods (Accessories) > Noise Cancellation with One AirPod. Mac: System Settings > Accessibility > Audio.",
+      "pro2": false,
+      "pro3": false,
+      "requires": "Listed by Apple only for AirPods 4 (ANC), AirPods 5 and AirPods Pro. Pro 2 and Pro 3 are not named for this feature in the guide; verify on the device.",
+      "iphoneXR_iOS18": "no",
+      "iphoneXR_note": "Not listed for AirPods Pro 2 in Apple's guide.",
+      "intelMac_macOS26": "no",
+      "intelMac_note": "Not listed for AirPods Pro 2 in Apple's guide.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/adjust-listening-mode-settings-dev6d977ff21/27/web/27"
+      ]
+    },
+    {
+      "id": "off-listening-mode",
+      "title": "Off listening mode",
+      "category": "Listening modes",
+      "summary": "Turns off all listening modes so no noise control or Hearing Protection is active. Apple says for Pro 2 and Pro 3 the Off option appears only after you enable it.",
+      "how": "iPhone: Settings > [AirPods name] > turn on Off Listening Mode (tap Audio & Routing if missing). Mac: System Settings > click AirPods > Off Listening Mode.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Pro 2 and Pro 3. Enable it once in settings; Apple warns that hearing is not protected in Off.",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "Apple's guide shows the path but does not give an iOS version.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Apple's guide gives a Mac path for Off Listening Mode; no Intel exclusion listed.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/switch-between-listening-modes-dev9812f5cc3/27/web/27"
+      ]
+    },
+    {
+      "id": "personalized-spatial-audio",
+      "title": "Personalized Spatial Audio",
+      "category": "Spatial audio",
+      "summary": "Builds a profile of your ear and head shape with the iPhone camera so Spatial Audio sounds tuned to you. The profile syncs across Apple devices.",
+      "how": "Open the case lid with AirPods inside next to the iPhone and follow prompts, or Settings > [AirPods name] > Personalized Spatial Audio > Personalize Spatial Audio.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "iPhone with TrueDepth camera to create the profile. Profile syncs on iOS 16, iPadOS 16.1, macOS 13 or later (Apple).",
+      "iphoneXR_iOS18": "partial",
+      "iphoneXR_note": "Profile needs a TrueDepth iPhone; XR has Face ID, but the Apple spec page was not text-readable in this run, so TrueDepth on XR is not re-verified. Spatial Audio itself runs on iOS 18.",
+      "intelMac_macOS26": "partial",
+      "intelMac_note": "Profile is created on iPhone and synced; head tracking on Mac needs Apple silicon.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://support.apple.com/guide/airpods/control-spatial-audio-and-head-tracking-dev00eb7e0a3/27/web/27"
+      ]
+    },
+    {
+      "id": "head-tracking-fixed-and-head-tracked",
+      "title": "Spatial Audio: Fixed and Head Tracked",
+      "category": "Spatial audio",
+      "summary": "Spatial Audio can be Fixed (sound stays with the device) or Head Tracked (sound stays put in the room as you turn). Pro 3 calls its version dynamic head tracking.",
+      "how": "Control Center > touch and hold volume > Spatial Audio (lower right) > Off, Fixed or Head Tracked. The choice is remembered per app.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Head tracking on iPhone or iPad; on Mac it needs an Apple silicon Mac (Apple's guide).",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Control Center setting; Apple's guide gives no version, and iOS 18 is newer than the iOS 16 baseline Apple cites.",
+      "intelMac_macOS26": "no",
+      "intelMac_note": "Apple's guide says Spatial Audio with head tracking on Mac requires Apple silicon.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/control-spatial-audio-and-head-tracking-dev00eb7e0a3/27/web/27",
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://www.apple.com/airpods-pro/"
+      ]
+    },
+    {
+      "id": "spatialize-stereo",
+      "title": "Spatialize Stereo",
+      "category": "Spatial audio",
+      "summary": "Simulates Spatial Audio for ordinary stereo content that is not Dolby Atmos.",
+      "how": "Control Center > touch and hold volume > Spatial Audio > if the source is not Dolby Atmos, choose Spatialize Stereo, then an option.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Needs AirPods Pro or AirPods Max per MacRumors (2021), which introduced it in iOS 15; works with non-Dolby stereo content.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Introduced in iOS 15 per MacRumors (2021), so present on iOS 18.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Introduced with macOS Monterey per MacRumors; Intel behaviour on macOS 26 not checked.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/beats/dev7db73ea55/web",
+        "https://www.macrumors.com/2021/06/09/ios-15-spatialize-stereo-feature"
+      ]
+    },
+    {
+      "id": "dolby-atmos-music-video",
+      "title": "Dolby Atmos music and video",
+      "category": "Spatial audio",
+      "summary": "Immersive surround for Dolby Atmos content in supported apps. Apple says not all content is available in Dolby Atmos.",
+      "how": "Play a supported Atmos title in a supported app; Spatial Audio then engages. Control Center > Spatial Audio to choose Fixed or Head Tracked.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Compatible content in supported apps; Apple's footnote says not all content is Dolby Atmos.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Dolby Atmos playback is a software feature of the iPhone with supported apps; no extra requirement found.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Atmos on Mac is not confirmed for Intel in the pages opened.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://support.apple.com/guide/airpods/control-spatial-audio-and-head-tracking-dev00eb7e0a3/27/web/27"
+      ]
+    },
+    {
+      "id": "spatial-audio-facetime-games",
+      "title": "Spatial Audio in FaceTime and games",
+      "category": "Spatial audio",
+      "summary": "Spatial Audio and head tracking work in supported shows, movies, songs, games and FaceTime calls. Pro 3 page highlights dynamic head tracking for group FaceTime and gaming.",
+      "how": "Start the call or game with AirPods connected, then Control Center > Spatial Audio. Set per app.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Supported app; iPhone with Spatial Audio controls.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Spatial Audio for FaceTime and games is standard on iOS 18.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Apple's guide ties head tracking on Mac to Apple silicon; Fixed mode on Intel not confirmed.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/control-spatial-audio-and-head-tracking-dev00eb7e0a3/27/web/27",
+        "https://www.apple.com/airpods-pro/"
+      ]
+    },
+    {
+      "id": "stem-press-play-pause",
+      "title": "Press the stem to play or pause",
+      "category": "Controls",
+      "summary": "A single press on the stem plays or pauses audio, and answers or ends calls when one is ringing.",
+      "how": "Press the stem on either AirPod.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "None.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Basic control; no iOS requirement.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Media control works with a paired Mac.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/use-controls-and-gestures-with-your-airpods-devb2c431317/27/web/27",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "id": "stem-double-triple-skip",
+      "title": "Double press to skip forward, triple press to skip back",
+      "category": "Controls",
+      "summary": "Double-press the stem for next track, triple-press for previous track.",
+      "how": "Double-press or triple-press the stem.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "None.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Basic control.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Works with a paired Mac.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/use-controls-and-gestures-with-your-airpods-devb2c431317/27/web/27",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "id": "stem-press-and-hold-custom",
+      "title": "Customizable press and hold",
+      "category": "Controls",
+      "summary": "Press and hold on either stem switches listening modes or activates Siri. Apple says Pro 2 and Pro 3 can set the action per AirPod. Pressing and holding both at once starts Live Translation.",
+      "how": "iPhone: Settings > [AirPods name] > Press and Hold AirPods > Left or Right (tap Controls & Gestures first if missing). Mac: System Settings > click AirPods > Press and Hold AirPods.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Pro 2 and later.",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "Apple's guide shows the Settings path but gives no iOS version.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Mac path listed in Apple's guide.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/change-settings-for-airpods-or-airpods-pro-dev57e5b7e58/27/web/27",
+        "https://support.apple.com/guide/airpods/use-controls-and-gestures-with-your-airpods-devb2c431317/27/web/27"
+      ]
+    },
+    {
+      "id": "volume-swipe",
+      "title": "Volume swipe on the stem",
+      "category": "Controls",
+      "summary": "Lightly swipe up or down on the stem to change volume. Can be turned off or set to a longer swipe.",
+      "how": "Swipe the stem. To turn off: Settings > Accessibility > AirPods > turn off Volume Swipe (Mac: System Settings > Accessibility > Audio).",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Force sensor with volume swipe on Pro 2 and Pro 3 (Apple guide).",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "Apple's guide lists it for Pro 2 and Pro 3; the iOS version where Pro 2 gained it is not confirmed.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Mac accessibility path exists; no Intel detail.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/change-forcesensor-or-button-settings-dev68116dd52/27/web/27",
+        "https://support.apple.com/guide/airpods/use-controls-and-gestures-with-your-airpods-devb2c431317/27/web/27"
+      ]
+    },
+    {
+      "id": "mute-unmute-and-end-call-stem",
+      "title": "Mute, unmute and end calls from the stem",
+      "category": "Controls",
+      "summary": "By default one press on the stem mutes or unmutes during a call, and two presses end it. You can swap these actions.",
+      "how": "Settings > [AirPods name] > Mute & Unmute or End Call, then choose Press Once or Press Twice (tap Controls & Gestures if missing).",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Pro 2 and Pro 3 (defaults as listed).",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Mute on the stem was introduced with iOS 17 for Pro 2 (9to5Mac).",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Apple's guide does not describe stem mute on Mac.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/change-settings-for-airpods-or-airpods-pro-dev57e5b7e58/27/web/27",
+        "https://support.apple.com/guide/airpods/answer-calls-airpods3-4-5-airpodspro-devac96438de/27/web/27",
+        "https://9to5mac.com/2023/09/18/five-new-airpods-pro-2-features/",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "id": "camera-remote",
+      "title": "Camera remote",
+      "category": "Controls",
+      "summary": "Use the stem to take photos or start and stop video in supported camera apps on iPhone or iPad, from a distance.",
+      "how": "Settings > [AirPods name] > Camera Remote (tap Controls & Gestures if missing), then Press Once or Press and Hold. Open the Camera app and use the stem.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "iOS 26 or iPadOS 26 and later with Pro 2 or later (Apple footnote).",
+      "iphoneXR_iOS18": "no",
+      "iphoneXR_note": "Requires iOS 26; XR is on iOS 18.",
+      "intelMac_macOS26": "no",
+      "intelMac_note": "Feature is for iPhone and iPad camera apps.",
+      "poland": "unverified",
+      "sources": [
+        "https://support.apple.com/guide/airpods/use-airpods-with-camera-apps-dev8e2a2ba2e/27/web/27",
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://9to5mac.com/2025/11/20/ios-26-gave-airpods-pro-seven-feature-upgrades-heres-whats-new/"
+      ]
+    },
+    {
+      "id": "camera-microphone",
+      "title": "AirPods as camera microphone",
+      "category": "Controls",
+      "summary": "Use AirPods as a lapel-style microphone in supported camera apps, with Automatic, Standard, Voice Isolation or Wide Spectrum mic modes.",
+      "how": "Camera app, Video mode > Control Center > Camera Controls > Input: your AirPods > Mic mode.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "iOS 26 or iPadOS 26 and later. Apple's guide says it is not available in all countries, including the EU (Poland is an EU country).",
+      "iphoneXR_iOS18": "no",
+      "iphoneXR_note": "Requires iOS 26.",
+      "intelMac_macOS26": "no",
+      "intelMac_note": "Feature is for iPhone and iPad camera apps.",
+      "poland": "no",
+      "sources": [
+        "https://support.apple.com/guide/airpods/use-airpods-with-camera-apps-dev8e2a2ba2e/27/web/27"
+      ]
+    },
+    {
+      "id": "hearing-test",
+      "title": "Hearing Test",
+      "category": "Hearing health",
+      "summary": "About a 5 minute test on iPhone or iPad that checks your hearing through the AirPods and produces an audiogram you can export as PDF. Intended for people 18 and older.",
+      "how": "Settings > [AirPods name] > Take a Hearing Test (tap Hearing Health first if missing). Quiet room recommended.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "iOS 18.1 or iPadOS 18 and later on iPhone or iPad, AirPods Pro 2 or later with latest firmware. Regulated feature, offered region by region.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "iOS 18.1 and later runs on XR.",
+      "intelMac_macOS26": "no",
+      "intelMac_note": "Hearing Test is iPhone and iPad only; the Mac supports Hearing Aid, not the test.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/hearing-health-features-airpodspro2-devd9aac5b42/27/web/27",
+        "https://www.apple.com/airpods-pro/feature-availability/",
+        "https://www.macrumors.com/2024/10/21/airpods-pro-hearing-features-launching-in-ios-18-1/",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "id": "hearing-aid",
+      "title": "Hearing Aid",
+      "category": "Hearing health",
+      "summary": "FDA-authorized hearing aid mode for perceived mild to moderate hearing loss, using your audiogram to adjust sound. Adjust amplification, balance and tone; Pro 3 gives 67% more battery in this mode than Pro 2.",
+      "how": "Settings > [AirPods name] > Hearing Assistance (tap Hearing Health if missing), turn Hearing Aid on, then Adjustments. Mac: System Settings > click AirPods > Hearing Health.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Pro 2 or later, iOS 18 or iPadOS 18 or later, or a compatible Mac with macOS Sequoia or later. Hearing test or audiogram needed.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Supported on iOS 18.1 and later.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Apple lists Hearing Aid on a compatible Mac with macOS Sequoia or later; Intel model compatibility not named separately.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/hearing-health-features-airpodspro2-devd9aac5b42/27/web/27",
+        "https://www.apple.com/airpods-pro/feature-availability/",
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://www.apple.com/airpods-pro/"
+      ]
+    },
+    {
+      "id": "automatic-conversation-boost",
+      "title": "Automatic Conversation Boost",
+      "category": "Hearing health",
+      "summary": "With Hearing Aid on, AirPods focus on the person speaking in front of you in noisy places, without a manual switch in most regions.",
+      "how": "Turns on with Hearing Aid. Manual toggle: Settings > [AirPods name] > Hearing Assistance > Adjustments > Conversation Boost (where shown).",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Pro 2 or later on iOS 26 or later (Apple footnote).",
+      "iphoneXR_iOS18": "no",
+      "iphoneXR_note": "Requires iOS 26.",
+      "intelMac_macOS26": "no",
+      "intelMac_note": "Requires iOS 26 on iPhone; not offered as a Mac-driven feature.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://support.apple.com/guide/airpods/hearing-health-features-airpodspro2-devd9aac5b42/27/web/27",
+        "https://www.apple.com/airpods-pro/feature-availability/"
+      ]
+    },
+    {
+      "id": "hearing-protection",
+      "title": "Hearing Protection",
+      "category": "Hearing health",
+      "summary": "Reduces exposure to loud environmental noise in all three listening modes. Not suitable against gunfire, fireworks, jackhammers or sustained sound above 110 dBA.",
+      "how": "On by default whenever a listening mode is on; it is off when the Off mode is selected or Loud Sound Reduction is off for Transparency and Adaptive Audio. On/off settings path not confirmed in this run.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Pro 2 or later with latest firmware; iOS 18, iPadOS 18 or macOS Sequoia and later. Charged AirPods required.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Supported on iOS 18.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Apple lists Mac with macOS Sequoia or later as a supported host.",
+      "poland": "unverified",
+      "sources": [
+        "https://support.apple.com/en-us/120850",
+        "https://www.apple.com/airpods-pro/feature-availability/",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "id": "media-assist",
+      "title": "Media Assist",
+      "category": "Hearing health",
+      "summary": "Hearing accessibility option that Apple's guide mentions as an AirPods setting that conflicts with Headphone Accommodations on Mac. Details not documented in the pages opened.",
+      "how": "unverified",
+      "pro2": true,
+      "pro3": true,
+      "requires": "unverified",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "Feature details not confirmed.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Apple's guide says Headphone Accommodations needs Hearing Aid and Media Assist off in AirPods settings on Mac.",
+      "poland": "unverified",
+      "sources": [
+        "https://support.apple.com/guide/airpods/set-headphone-accommodations-devcd05671ab/27/web/27"
+      ]
+    },
+    {
+      "id": "live-listen",
+      "title": "Live Listen",
+      "category": "Hearing health",
+      "summary": "Uses the iPhone or iPad microphone to amplify a sound source near the device, streamed to your AirPods.",
+      "how": "Control Center on iPhone or iPad: add the Hearing control if missing, tap Live Listen, then place the device near the sound source.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "iPhone or iPad with Control Center; minimum iOS not stated in the guide.",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "Apple's guide targets iOS 27; iOS 18 requirement not confirmed.",
+      "intelMac_macOS26": "no",
+      "intelMac_note": "Apple's guide describes Live Listen from iPhone or iPad Control Center.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/use-live-listen-dev85c352340/27/web/27",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "id": "headphone-accommodations",
+      "title": "Headphone Accommodations",
+      "category": "Hearing health",
+      "summary": "Amplifies soft sounds and adjusts tone for phone calls and media. Tuning options: Balanced Tone, Vocal Range or Brightness, with Slight, Moderate or Strong amplification.",
+      "how": "Settings > Accessibility > Audio & Visual > Headphone Accommodations > Customize Audio. Mac: System Settings > Accessibility > Audio > Headphone Accommodations.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Accessibility setting on iPhone, iPad or Mac. Pro-only Transparency controls need a recent OS.",
+      "iphoneXR_iOS18": "partial",
+      "iphoneXR_note": "Basic accommodations are in iOS settings; the newest Transparency controls depend on a recent OS not confirmed for iOS 18.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Available under Accessibility > Audio on macOS; requires Hearing Aid and Media Assist off.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/set-headphone-accommodations-devcd05671ab/27/web/27",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "id": "transparency-customization",
+      "title": "Customize Transparency mode",
+      "category": "Hearing health",
+      "summary": "Adjust amplification, balance and tone of what you hear in Transparency; Ambient Noise Reduction slider; Own Voice Amplification; Conversation Boost in Transparency.",
+      "how": "Settings > Accessibility > Audio & Visual > Headphone Accommodations > turn on Transparency > Customize Transparency. Mac: System Settings > Accessibility > Audio.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Pro 2 and later with Headphone Accommodations on.",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "iOS version for the full Customize Transparency set not confirmed.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Apple's guide lists the Mac path.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/use-and-customize-transparency-mode-dev966f5f818/27/web/27"
+      ]
+    },
+    {
+      "id": "background-sounds",
+      "title": "Background Sounds",
+      "category": "Hearing health",
+      "summary": "Plays calming sounds such as ocean or rain through the AirPods to mask noise. Can run during media, use an EQ and stop on a timer.",
+      "how": "Settings > Accessibility > Audio & Visual > Background Sounds. Mac: System Settings > Accessibility > Audio > Background Sounds. Quick toggle: Hearing control in Control Center.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Apple's guide is written for iOS 27; the minimum for iOS 18 is not confirmed.",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "Minimum iOS not confirmed.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Mac path exists in Apple's guide; macOS 26 availability not confirmed.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/play-background-sounds-deva1bf8faad/27/web/27"
+      ]
+    },
+    {
+      "id": "mono-audio",
+      "title": "Mono Audio",
+      "category": "Hearing health",
+      "summary": "Plays the same sound in both ears instead of stereo. Turns off Spatial Audio and head tracking while on.",
+      "how": "Settings > Accessibility > Audio & Visual > Mono Audio. Mac: System Settings > Accessibility > Audio > Play stereo audio as mono.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "None listed in Apple's guide.",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "Minimum iOS not stated; the setting is an accessibility option.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Mac path listed in Apple's guide.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/play-the-same-sound-in-both-of-your-airpods-dev2b840e13e/27/web/27"
+      ]
+    },
+    {
+      "id": "headphone-audio-levels",
+      "title": "Headphone audio levels and notifications",
+      "category": "Hearing health",
+      "summary": "Apple lists Headphone levels among the AirPods accessibility features. The notification behaviour and settings path were not documented in the pages opened.",
+      "how": "unverified",
+      "pro2": true,
+      "pro3": true,
+      "requires": "unverified",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "Not confirmed in the pages opened.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Not confirmed.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "id": "custom-eq",
+      "title": "Custom EQ",
+      "category": "Hearing health",
+      "summary": "Three-band Low, Mid and High equalizer stored on the AirPods and carried to other devices.",
+      "how": "Settings > [AirPods name] > Audio & Routing > Equalizer > Custom, then drag Low, Mid and High. Mac: System Settings > click AirPods > Audio & Routing > Equalizer > Custom.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Apple's guide lists it for supported models; minimum iOS not stated.",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "Minimum iOS not stated.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Mac path listed in Apple's guide.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/customize-eq-te819024i19r/27/web/27"
+      ]
+    },
+    {
+      "id": "adaptive-eq",
+      "title": "Adaptive EQ",
+      "category": "Hearing health",
+      "summary": "Tunes the sound to your ears in real time using inward-facing microphones. Apple lists it as a Pro 3 feature.",
+      "how": "Enabled on Pro 3 in the AirPods settings; exact path not confirmed.",
+      "pro2": false,
+      "pro3": true,
+      "requires": "AirPods Pro 3 only, per Apple's product page.",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "Pro 3 feature; the iOS requirement for Pro 3 on iOS 18 is not stated in the pages opened.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Not stated.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/airpods-pro/"
+      ]
+    },
+    {
+      "id": "voice-isolation",
+      "title": "Voice Isolation",
+      "category": "Microphone and calls",
+      "summary": "Mic mode that suppresses background noise so your voice comes through clearly on calls. Mic modes are Automatic, Standard, Voice Isolation.",
+      "how": "During a call: Control Center > Mic Mode (exact path not confirmed in this run; Apple's support article 101993 covers it for iPhone and iPad).",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Pro 2 and later per Apple's footnote; the iOS version is not stated in the pages opened.",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "Automatic Mic Mode needs iOS 18 per Apple, but the Pro 2 Voice Isolation minimum was not confirmed directly.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Mac support not confirmed.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://www.apple.com/airpods-pro/"
+      ]
+    },
+    {
+      "id": "microphone-side-selection",
+      "title": "Microphone side selection",
+      "category": "Microphone and calls",
+      "summary": "Choose whether either AirPod is the mic, or always the left or right one even when it is out of the ear or in the case.",
+      "how": "Settings > [AirPods name] > Microphone (tap Audio & Routing if missing): Automatically Switch, Always Left or Always Right. Mac: System Settings > click AirPods > Microphone.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Pro 2 and later.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Long-standing setting; no newer iOS gate in Apple's guide.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Mac path listed in Apple's guide.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/change-settings-for-airpods-or-airpods-pro-dev57e5b7e58/27/web/27"
+      ]
+    },
+    {
+      "id": "studio-quality-recording",
+      "title": "Studio-quality audio recording",
+      "category": "Microphone and calls",
+      "summary": "iOS 26 improves audio recording with AirPods mics in apps such as Camera and Voice Memos, with Voice Isolation support.",
+      "how": "Use AirPods as the input in a recording app (Voice Memos, Camera). Path not confirmed in detail.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "iOS 26 or later on iPhone with Pro 2 or later (9to5Mac list). Apple's Pro 3 page lists it.",
+      "iphoneXR_iOS18": "no",
+      "iphoneXR_note": "Requires iOS 26.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Engadget's iOS 26 preview says the improved recording is available on Macs too; Intel behaviour not confirmed.",
+      "poland": "yes",
+      "sources": [
+        "https://9to5mac.com/2025/11/20/ios-26-gave-airpods-pro-seven-feature-upgrades-heres-whats-new/",
+        "https://www.engadget.com/audio/headphones/ios-26-updates-for-airpods-preview-enhanced-audio-recording-camera-remote-and-more-173036046.html",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "id": "enhanced-call-voice-quality",
+      "title": "Enhanced voice quality on calls",
+      "category": "Microphone and calls",
+      "summary": "iOS 26 improves how your voice sounds on calls through AirPods Pro 2, Pro 3 and AirPods 4 (ANC).",
+      "how": "Automatic with iOS 26 on iPhone; no setting path confirmed.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "iOS 26 or later with compatible AirPods.",
+      "iphoneXR_iOS18": "no",
+      "iphoneXR_note": "Requires iOS 26.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Not confirmed for Mac.",
+      "poland": "yes",
+      "sources": [
+        "https://9to5mac.com/2025/11/20/ios-26-gave-airpods-pro-seven-feature-upgrades-heres-whats-new/"
+      ]
+    },
+    {
+      "id": "hey-siri",
+      "title": "Hey Siri",
+      "category": "Siri and intelligence",
+      "summary": "Voice activation of Siri from AirPods on iPhone, iPad, Mac or Apple Watch, for example to play music, make calls or get directions.",
+      "how": "Settings > Siri > Requests, then choose Hey Siri (or Siri where available). Mac: System Settings > Siri.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Siri turned on, Apple Account, internet connection.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Standard Siri voice trigger.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Apple's footnote excludes only the bare 'Siri' trigger on Intel Macs, not 'Hey Siri'.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/use-siri-devc2c0f438a/27/web/27",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "id": "siri-without-hey",
+      "title": "Say just 'Siri' (no 'Hey')",
+      "category": "Siri and intelligence",
+      "summary": "On AirPods 4, AirPods 5, Pro 2, Pro 3 and Max 2 you can say just 'Siri' to activate it. Apple says this may not be available in every language or area.",
+      "how": "Settings > Siri > Requests, then tap 'Siri' rather than 'Hey Siri' (where offered). Apple says it is not available on AirPods with the H1 chip or on Intel-based Macs.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Latest OS on the device; not available on H1 AirPods or Intel Macs; region and language limits.",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "Apple does not state the iOS version for the bare 'Siri' trigger in the pages opened.",
+      "intelMac_macOS26": "no",
+      "intelMac_note": "Apple's spec footnote says activating with just 'Siri' is not available on Intel-based Mac computers.",
+      "poland": "unverified",
+      "sources": [
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://support.apple.com/guide/airpods/use-siri-devc2c0f438a/27/web/27"
+      ]
+    },
+    {
+      "id": "announce-notifications-and-calls",
+      "title": "Announce Notifications and Announce Calls",
+      "category": "Siri and intelligence",
+      "summary": "Siri reads incoming calls and notifications through the AirPods; time-sensitive ones are announced automatically.",
+      "how": "Settings > Notifications > Announce Notifications, then choose Headphones Only or Headphones. Apple Watch and iPhone paths are in Apple's guide.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Paired iPhone or iPad; choose which apps to announce.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Long-standing iPhone setting; Apple's guide states no newer version gate.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Apple's guide describes iPhone and Apple Watch paths; Mac not described.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/use-siri-devc2c0f438a/27/web/27",
+        "https://support.apple.com/guide/airpods/listen-and-respond-to-messages-dev8c670727e/27/web/27"
+      ]
+    },
+    {
+      "id": "siri-interactions-head-gestures",
+      "title": "Siri Interactions (head gestures)",
+      "category": "Siri and intelligence",
+      "summary": "Nod to accept a call or reply to a notification, shake to decline or dismiss. Apple says it is private and needs no voice or hands.",
+      "how": "Turn on Announce Calls and Announce Notifications, then use Settings > [AirPods name] > Controls & Gestures / Head Gestures where shown.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Announce Calls and Announce Notifications on; latest iOS. Apple's 2024 newsroom release tested it on iOS 18 with Pro 2.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Apple tested Siri Interactions on iOS 18 with AirPods Pro 2 (2024 newsroom).",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Apple's guide describes head gestures for iPhone Siri announcements; no Mac description found.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/lu/newsroom/2024/06/airpods-introduce-convenient-ways-to-communicate-and-interact/",
+        "https://support.apple.com/guide/airpods/use-controls-and-gestures-with-your-airpods-devb2c431317/27/web/27",
+        "https://support.apple.com/guide/airpods/answer-calls-airpods3-4-5-airpodspro-devac96438de/27/web/27",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "id": "siri-ai-beta",
+      "title": "Siri AI (beta)",
+      "category": "Siri and intelligence",
+      "summary": "The new Siri with Apple Intelligence, available hands-free through Pro 3 and listed for Pro 2 and later in Apple's comparison; English only and in beta.",
+      "how": "Activate Siri on AirPods. Beta; requires enabling on the device.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "iOS 27 beta on the Pro 3 page; Apple Intelligence-capable iPhone; English.",
+      "iphoneXR_iOS18": "no",
+      "iphoneXR_note": "Requires Apple Intelligence and a newer OS.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Not confirmed.",
+      "poland": "unverified",
+      "sources": [
+        "https://www.apple.com/airpods-pro/",
+        "https://www.apple.com/airpods-pro/compare/",
+        "https://support.apple.com/121115"
+      ]
+    },
+    {
+      "id": "live-translation",
+      "title": "Live Translation",
+      "category": "Siri and intelligence",
+      "summary": "Translates speech from a nearby person into your language in your AirPods, with the transcript on iPhone. Beta, limited languages and regions.",
+      "how": "Press and hold the stem on both AirPods at once, or Translate app > Live > Start Translation. Download languages first: Settings > [AirPods name] > Translation > Languages (tap Live Translation (Beta) if missing).",
+      "pro2": true,
+      "pro3": true,
+      "requires": "iPhone 15 Pro or Pro Max, or iPhone 16 or later, with Apple Intelligence on iOS 26 (Apple's guide); Pro 2 or later with latest firmware.",
+      "iphoneXR_iOS18": "no",
+      "iphoneXR_note": "XR cannot run Apple Intelligence and is on iOS 18, not iOS 26.",
+      "intelMac_macOS26": "no",
+      "intelMac_note": "Requires an Apple Intelligence iPhone.",
+      "poland": "unverified",
+      "sources": [
+        "https://support.apple.com/guide/airpods/translate-in-person-conversations-dev9c215ca94/27/web/27",
+        "https://support.apple.com/121115",
+        "https://www.apple.com/airpods-pro/"
+      ]
+    },
+    {
+      "id": "battery-life-listening",
+      "title": "Battery life (earbuds)",
+      "category": "Battery and case",
+      "summary": "Pro 3: up to 8 hours with ANC, 7.5 hours with Spatial Audio and head tracking, 6.5 hours during heart-rate workouts. Pro 2: up to 6 hours listening with ANC on (Apple compare table).",
+      "how": "Battery percentage: Settings > [AirPods name] (battery row), or the Batteries widget on iPhone. Mac: click the AirPods battery in the menu bar.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Apple's figures are measured at 50% volume with a 358-track playlist; real results vary.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Battery readout available on iOS 18.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Battery readout in the menu bar on macOS.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://www.apple.com/airpods-pro/compare/",
+        "https://support.apple.com/guide/airpods/charge-airpods-devde25a4bbe/27/web/27",
+        "https://www.apple.com/airpods-pro/"
+      ]
+    },
+    {
+      "id": "battery-life-case",
+      "title": "Battery life with the case",
+      "category": "Battery and case",
+      "summary": "Pro 3 case: up to 24 hours of listening with ANC on. Pro 2 with the case is listed by Apple in several rows of the comparison table, which could not be assigned to a single figure in this run.",
+      "how": "Charge the case; the total is shown in the battery widget or Settings.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Pro 3 figure from Apple's spec page; Pro 2 figure unverified.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "No iOS gate for the figure itself.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Battery readout on Mac.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://www.apple.com/airpods-pro/compare/"
+      ]
+    },
+    {
+      "id": "fast-charge-five-minutes",
+      "title": "Five minutes of charge",
+      "category": "Battery and case",
+      "summary": "Pro 3: 5 minutes in the case gives around 1 hour of listening (Apple). Pro 2 figure not confirmed in this run.",
+      "how": "Put the earbuds in the case and charge; no setting needed.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Charging case with USB-C or MagSafe.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "No iOS requirement.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Hardware feature.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://www.apple.com/airpods-pro/compare/"
+      ]
+    },
+    {
+      "id": "optimized-battery-charging",
+      "title": "Optimized charging (Optimized Charge Limit)",
+      "category": "Battery and case",
+      "summary": "Pro 3 learns your daily usage and sets a charge limit that adapts to protect the battery, showing a divided charge ring when you open the case.",
+      "how": "Settings > [AirPods name] > Battery > Optimized Charge Limit (Pro 3).",
+      "pro2": false,
+      "pro3": true,
+      "requires": "Apple's guide describes the adaptive limit for AirPods Pro 3; Pro 2 is not named there.",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "iOS requirement not stated.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Not stated.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/charge-airpods-devde25a4bbe/27/web/27",
+        "https://www.apple.com/airpods-pro/"
+      ]
+    },
+    {
+      "id": "charging-notifications",
+      "title": "Charging notifications",
+      "category": "Battery and case",
+      "summary": "iPhone notifies you when the AirPods need charging and when they are fully charged.",
+      "how": "Settings > [AirPods name] > Battery > Charging Notifications.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "iOS 26 (9to5Mac lists it as new in iOS 26 for AirPods).",
+      "iphoneXR_iOS18": "no",
+      "iphoneXR_note": "Requires iOS 26.",
+      "intelMac_macOS26": "no",
+      "intelMac_note": "Setting is on iPhone or iPad.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/charge-airpods-devde25a4bbe/27/web/27",
+        "https://9to5mac.com/2025/11/20/ios-26-gave-airpods-pro-seven-feature-upgrades-heres-whats-new/"
+      ]
+    },
+    {
+      "id": "charging-options",
+      "title": "Charging options (MagSafe, Qi, Apple Watch, USB-C)",
+      "category": "Battery and case",
+      "summary": "Pro 3 case charges with MagSafe, Apple Watch charger, Qi-certified chargers or USB-C. The Pro 2 USB-C case also works with the Apple Watch charger and Qi chargers (Apple's compare table). Pro 2 Lightning case uses a Lightning cable.",
+      "how": "Place the case status light up on the charger, or plug USB-C in.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "MagSafe needs a MagSafe charger; Qi needs a Qi-certified charger.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Hardware, no iOS requirement.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Hardware, no Mac requirement.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://www.apple.com/airpods-pro/compare/",
+        "https://support.apple.com/guide/airpods/charge-airpods-devde25a4bbe/27/web/27"
+      ]
+    },
+    {
+      "id": "charging-case-speaker",
+      "title": "Case speaker for Find My",
+      "category": "Battery and case",
+      "summary": "The charging case has a speaker so Find My can play a sound from the case. Apple's Pro 3 footnote says Find My functionality needs iOS 27 or later.",
+      "how": "Find My app > Devices > select AirPods > Play Sound (the case option is on the device, not on iCloud.com, per Apple's guide).",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Pro 3: iOS 27 or later per Apple's footnote. Pro 2 USB-C case has a speaker per the comparison table.",
+      "iphoneXR_iOS18": "no",
+      "iphoneXR_note": "Pro 3 case speaker needs iOS 27 per Apple's footnote; XR is on iOS 18.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Apple's footnote ties Find My functionality to iOS 27 on iPhone; Mac behaviour not confirmed.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://www.apple.com/airpods-pro/compare/",
+        "https://support.apple.com/guide/airpods/find-your-airpods-dev8e8b93d71/27/web/27"
+      ]
+    },
+    {
+      "id": "charging-case-lanyard-loop",
+      "title": "Lanyard loop",
+      "category": "Battery and case",
+      "summary": "The MagSafe USB-C case comes with a lanyard loop; Pro 3 includes it in the box.",
+      "how": "Attach the loop to the case.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Hardware, USB-C case versions.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Hardware.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Hardware.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://www.apple.com/airpods-pro/compare/"
+      ]
+    },
+    {
+      "id": "charging-case-sounds",
+      "title": "Charging case sounds",
+      "category": "Battery and case",
+      "summary": "The case plays a sound when it pairs or charges on Pro 2 and Pro 3 (USB-C models), and you can turn it off.",
+      "how": "Settings > [AirPods name] > Audio & Routing > Enable Charging Case Sounds on or off. Mac: System Settings > click AirPods > Enable Charging Case Sounds.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Pro 2 and Pro 3 charging case (USB-C) per Apple's guide.",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "Minimum iOS not stated.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Mac path listed in Apple's guide.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/change-settings-for-airpods-or-airpods-pro-dev57e5b7e58/27/web/27",
+        "https://support.apple.com/guide/airpods/adjust-the-volume-of-sound-effects-dev33d32b86b/27/web/27"
+      ]
+    },
+    {
+      "id": "sleep-detection-pause-media",
+      "title": "Pause media when falling asleep",
+      "category": "Battery and case",
+      "summary": "iOS 26 can pause media when it detects you have fallen asleep, saving your place and preserving battery. Apple does not describe the detection method.",
+      "how": "Settings on iPhone: connect AirPods, open Settings, then turn on Pause Media When Falling Asleep (MacRumors).",
+      "pro2": true,
+      "pro3": true,
+      "requires": "iOS 26 on iPhone with latest AirPods firmware; no Apple Watch needed.",
+      "iphoneXR_iOS18": "no",
+      "iphoneXR_note": "Requires iOS 26.",
+      "intelMac_macOS26": "no",
+      "intelMac_note": "iPhone feature.",
+      "poland": "yes",
+      "sources": [
+        "https://www.macrumors.com/how-to/ios-26-airpods-auto-pause-media-when-asleep/",
+        "https://9to5mac.com/2025/11/20/ios-26-gave-airpods-pro-seven-feature-upgrades-heres-whats-new/"
+      ]
+    },
+    {
+      "id": "automatic-switching",
+      "title": "Automatic switching",
+      "category": "Connectivity",
+      "summary": "AirPods move to whichever Apple device you start playing on, when all are signed into the same Apple Account. iOS 26 adds automatic switching for CarPlay.",
+      "how": "Manual switch: tap the AirPods icon in Control Center, or Now Playing. To stop auto switch to this iPhone: Settings > [AirPods name] > Connect to This iPhone > When Last Connected to This iPhone.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Same Apple Account on all devices; CarPlay automatic switching needs iOS 26.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Core automatic switching works on iOS 18; the CarPlay part needs iOS 26.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Apple's guide describes switching to and from Mac.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/switch-airpods-between-apple-devices-dev228ba3df8/27/web/27",
+        "https://www.apple.com/airpods-pro/",
+        "https://9to5mac.com/2025/11/20/ios-26-gave-airpods-pro-seven-feature-upgrades-heres-whats-new/"
+      ]
+    },
+    {
+      "id": "audio-sharing",
+      "title": "Audio Sharing",
+      "category": "Connectivity",
+      "summary": "Share what you are listening to with a friend wearing compatible AirPods or Beats. Each listener gets their own volume and, on Pro 2 and Pro 3, their own listening mode.",
+      "how": "Control Center > touch and hold volume > AirPods icon > bring the friend's headphones close, then Share Audio.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Both headphones paired with a supported iPhone or iPad.",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "Minimum iOS not stated.",
+      "intelMac_macOS26": "no",
+      "intelMac_note": "Apple's guide covers iPhone and iPad only.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/share-audio-on-iphone-or-ipad-dev3786f35c8/27/web/27",
+        "https://www.apple.com/airpods-pro/"
+      ]
+    },
+    {
+      "id": "connect-apple-tv",
+      "title": "Connect to Apple TV",
+      "category": "Connectivity",
+      "summary": "AirPods can connect to Apple TV 4K or HD for watching, and Share Audio works there too.",
+      "how": "When the AirPods name appears on Apple TV, press the Siri Remote; or Control Center on Apple TV.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Apple TV with tvOS; Pro 2 and Pro 3 work with Apple TV per Apple's spec page.",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "Depends on the Apple TV side, not the iPhone; not tested.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Not applicable to the Mac path; not confirmed.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/share-audio-on-appletv-4k-dev28f39a9e7/27/web/27",
+        "https://support.apple.com/guide/airpods/switch-airpods-between-apple-devices-dev228ba3df8/27/web/27",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "id": "lossless-vision-pro",
+      "title": "Lossless audio with Apple Vision Pro",
+      "category": "Connectivity",
+      "summary": "Apple announced in 2023 that the USB-C AirPods Pro (2nd gen) support 20-bit, 48 kHz lossless audio with ultra-low latency when connected to Vision Pro. The Lightning model is not named for it.",
+      "how": "Pair AirPods with Vision Pro. Lossless is a Vision Pro path, not an iPhone setting.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Vision Pro. Pro 2 USB-C confirmed; Pro 3 not confirmed in Apple's current docs.",
+      "iphoneXR_iOS18": "no",
+      "iphoneXR_note": "Needs Vision Pro, not an iPhone feature.",
+      "intelMac_macOS26": "no",
+      "intelMac_note": "Needs Vision Pro, not a Mac feature.",
+      "poland": "yes",
+      "sources": [
+        "https://www.macrumors.com/2023/09/12/new-airpods-pro-features/",
+        "https://www.apple.com/airpods-pro/compare/"
+      ]
+    },
+    {
+      "id": "automatic-ear-detection",
+      "title": "Automatic ear detection",
+      "category": "Connectivity",
+      "summary": "Audio pauses when you take an AirPod out and resumes when you put it back in.",
+      "how": "Settings > [AirPods name] > Automatic Ear Detection on or off (tap Audio & Routing if missing). Mac: System Settings > click AirPods.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "None listed.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Long-standing setting.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Mac path listed.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/change-settings-for-airpods-or-airpods-pro-dev57e5b7e58/27/web/27"
+      ]
+    },
+    {
+      "id": "pair-with-non-apple-devices",
+      "title": "Pairing with non-Apple devices",
+      "category": "Connectivity",
+      "summary": "AirPods work as Bluetooth headphones with Android and other devices, but many features (Spatial Audio, Find My, switching) are limited.",
+      "how": "Put the AirPods in pairing mode and pair in the device's Bluetooth settings.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Bluetooth device; features limited.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Not relevant to iPhone pairing.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Bluetooth pairing with a Mac.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://support.apple.com/guide/airpods/which-airpods-do-i-have-dev1ffaae000/27/web/27"
+      ]
+    },
+    {
+      "id": "h2-chip",
+      "title": "H2 headphone chip",
+      "category": "Connectivity",
+      "summary": "Apple's H2 chip in each earbud handles audio processing for Adaptive Audio, Spatial Audio and noise control. Pro 2 and Pro 3 both use H2; Pro 3 adds the second-generation Ultra Wideband chip in the case.",
+      "how": "No setting; hardware.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "None.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Hardware in the earbuds.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Hardware in the earbuds.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/airpods-pro/compare/",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "id": "ios26-airpods-additions",
+      "title": "New in iOS 26 for AirPods",
+      "category": "Connectivity",
+      "summary": "iOS 26 added charging notifications, automatic switching for CarPlay, Live Translation, sleep pausing, studio-quality recording, camera remote and enhanced call voice quality. Most are exclusive to Pro 2, Pro 3 and AirPods 4 (ANC).",
+      "how": "Update iPhone to iOS 26 and AirPods firmware (connect them to a device).",
+      "pro2": true,
+      "pro3": true,
+      "requires": "iOS 26 on iPhone.",
+      "iphoneXR_iOS18": "no",
+      "iphoneXR_note": "XR cannot run iOS 26.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Mac parts of iOS 26 AirPods features not confirmed.",
+      "poland": "yes",
+      "sources": [
+        "https://9to5mac.com/2025/11/20/ios-26-gave-airpods-pro-seven-feature-upgrades-heres-whats-new/"
+      ]
+    },
+    {
+      "id": "firmware-updates",
+      "title": "Firmware updates",
+      "category": "Connectivity",
+      "summary": "AirPods firmware updates install from a connected Apple device, not by a separate app. Apple's firmware 9B47 was released on November 10, 2026 (MacRumors).",
+      "how": "Keep the AirPods connected to an iPhone or Mac and near a charger; the update installs over a few hours.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Latest firmware needed for many newer features (Apple's footnotes).",
+      "iphoneXR_iOS18": "partial",
+      "iphoneXR_note": "Firmware installs through the iPhone, but newer features need iOS 26 and Apple says some require the latest firmware.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Not confirmed for Intel Macs.",
+      "poland": "yes",
+      "sources": [
+        "https://www.macrumors.com/2026/11/10/apple-releases-airpods-firmware-9b47/",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "id": "find-my-airpods",
+      "title": "Find My",
+      "category": "Find My",
+      "summary": "See the current or last known location of your AirPods on a map, play a sound, or mark them as lost.",
+      "how": "Find My app > Devices > select AirPods. Or iCloud.com/find. Turn on Find My first, before they are lost.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Paired device signed into the same Apple Account. Pro 3 case speaker needs iOS 27.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Find My works on iOS 18.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Find My app on macOS 26.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/find-your-airpods-dev8e8b93d71/27/web/27"
+      ]
+    },
+    {
+      "id": "find-my-network",
+      "title": "Find My network",
+      "category": "Find My",
+      "summary": "Lets Find My show your AirPods for up to 24 hours after they last connected, even when out of range.",
+      "how": "Settings > [AirPods name] > Find My Network (tap Find My first if missing).",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Turn it on before the AirPods are lost. Apple's guide lists the models and does not name Pro 2 or Pro 3 in this section, so verify in the app.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Settings option on iOS 18.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Find My on macOS.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/find-your-airpods-dev8e8b93d71/27/web/27"
+      ]
+    },
+    {
+      "id": "separation-alerts",
+      "title": "Separation alerts (Notify When Left Behind)",
+      "category": "Find My",
+      "summary": "Alerts you when you leave your AirPods behind, with trusted locations such as home.",
+      "how": "Find My app > Devices > select AirPods > Notify When Left Behind. Mac: Find My > Devices > click AirPods > Notify When Left Behind.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Find My network on; notifications allowed for Find My.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Find My feature on iOS 18.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Mac path listed.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/find-your-airpods-dev8e8b93d71/27/web/27"
+      ]
+    },
+    {
+      "id": "precision-finding",
+      "title": "Precision Finding",
+      "category": "Find My",
+      "summary": "Directional guidance with haptics and sound to the exact location of your AirPods. Pro 3 page says its range is 1.5x greater than Pro 2.",
+      "how": "Find My on iPhone: select the AirPods and follow the Precision Finding arrow when the status shows Nearby.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Pro 2: iPhone 11 or later (MacRumors). Pro 3 expanded Precision Finding: iPhone Air or iPhone 15 or later, excluding iPhone 16e (Apple, availability varies by region).",
+      "iphoneXR_iOS18": "no",
+      "iphoneXR_note": "XR has no U1/U2 Ultra Wideband chip; Pro 2 needs iPhone 11 or later.",
+      "intelMac_macOS26": "no",
+      "intelMac_note": "Precision Finding is an iPhone feature.",
+      "poland": "unverified",
+      "sources": [
+        "https://www.macrumors.com/how-to/use-precision-finding-locate-airpods-pro-2",
+        "https://www.apple.com/airpods-pro/",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "id": "ultra-wideband-case-chip",
+      "title": "Ultra Wideband chip in the case",
+      "category": "Find My",
+      "summary": "Pro 2 case has a U1 chip; Pro 3 case has a second-generation UWB chip (U2) that Apple says extends Precision Finding range by 1.5x.",
+      "how": "Hardware; used by Precision Finding.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Compatible iPhone for Precision Finding.",
+      "iphoneXR_iOS18": "no",
+      "iphoneXR_note": "XR has no UWB chip for Precision Finding.",
+      "intelMac_macOS26": "no",
+      "intelMac_note": "Mac has no UWB for this.",
+      "poland": "unverified",
+      "sources": [
+        "https://www.apple.com/airpods-pro/compare/",
+        "https://www.apple.com/airpods-pro/"
+      ]
+    },
+    {
+      "id": "mark-each-airpod-lost",
+      "title": "Mark each AirPod or the case as lost",
+      "category": "Find My",
+      "summary": "Mark a single AirPod or the case as lost, separately from the pair, for Pro 2 and Pro 3 per Apple's guide.",
+      "how": "Find My app > Devices > select AirPods > Mark as Lost, or mark each AirPod separately where offered.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Find My.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Find My on iOS 18.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Find My on Mac.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/find-your-airpods-dev8e8b93d71/27/web/27"
+      ]
+    },
+    {
+      "id": "ear-tip-fit-test",
+      "title": "Ear tip fit test",
+      "category": "Fit and durability",
+      "summary": "A test on iPhone or iPad that measures the acoustic seal of your ear tips and suggests a size or position. Pro 2 calls it Ear Tip Fit Test; Pro 3 calls it Acoustic Seal Test.",
+      "how": "Settings > [AirPods name] > Test Acoustic Seal (Pro 3) or Ear Tip Fit Test (Pro 2).",
+      "pro2": true,
+      "pro3": true,
+      "requires": "iPhone or iPad.",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "Minimum iOS not stated in the guide.",
+      "intelMac_macOS26": "no",
+      "intelMac_note": "Run from iPhone or iPad settings.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/find-the-right-fit-with-airpodspro-dev5c4d302d7/27/web/27",
+        "https://support.apple.com/en-us/120850"
+      ]
+    },
+    {
+      "id": "ear-tip-sizes",
+      "title": "Ear tip sizes",
+      "category": "Fit and durability",
+      "summary": "Pro 2 includes four sizes (XS, S, M, L). Pro 3 has five, adding XXS. Medium comes fitted on both.",
+      "how": "Remove a tip by pulling firmly at its base; fit and check with the fit test.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Hardware.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Hardware.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Hardware.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/airpods-pro/compare/",
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://support.apple.com/guide/airpods/find-the-right-fit-with-airpodspro-dev5c4d302d7/27/web/27"
+      ]
+    },
+    {
+      "id": "water-sweat-resistance",
+      "title": "Sweat and water resistance",
+      "category": "Fit and durability",
+      "summary": "Pro 2 is rated IP54 and Pro 3 is rated IP57 (IEC 60529), for non-water sports and exercise. Resistance can decrease with wear; do not charge when wet.",
+      "how": "No setting; keep the case dry and clean.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Hardware.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Hardware.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Hardware.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/airpods-pro/compare/",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "id": "ear-tip-fit-noise-heart",
+      "title": "Ear fit and heart-rate contact",
+      "category": "Fit and durability",
+      "summary": "Good fit matters for the Pro 3 heart-rate sensor as well as the acoustic seal. Apple says the best tip size for seal and heart-rate contact may differ.",
+      "how": "Use the fit test and check that the sensor touches skin inside the ear.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "None.",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Hardware.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Hardware.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/find-the-right-fit-with-airpodspro-dev5c4d302d7/27/web/27",
+        "https://support.apple.com/guide/airpods/track-heart-rate-workouts-airpods-pro-3-dev1b40fb47d/27/web/27"
+      ]
+    },
+    {
+      "id": "heart-rate-workouts",
+      "title": "Heart rate sensing during workouts",
+      "category": "Fitness",
+      "summary": "Pro 3 has in-ear heart-rate sensors that track heart rate, calories and steps during workouts in Fitness, Fitness+ and supported third-party apps. Pro 2 does not have this sensor.",
+      "how": "Settings > [AirPods name] > Heart Rate on or off (tap Privacy if missing). Start a workout in Fitness or a third-party app.",
+      "pro2": false,
+      "pro3": true,
+      "requires": "Pro 3, iOS 26 or later on iPhone (Apple).",
+      "iphoneXR_iOS18": "no",
+      "iphoneXR_note": "Requires iOS 26.",
+      "intelMac_macOS26": "no",
+      "intelMac_note": "Fitness and heart data run on iPhone, not the Mac.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/track-heart-rate-workouts-airpods-pro-3-dev1b40fb47d/27/web/27",
+        "https://support.apple.com/en-us/123184",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "id": "fitness-without-watch",
+      "title": "Fitness app without an Apple Watch",
+      "category": "Fitness",
+      "summary": "Pro 3 can send heart-rate data to the Fitness app on iPhone without an Apple Watch. If you also wear a Watch, the two streams combine.",
+      "how": "Wear at least one AirPod connected to the iPhone, then start a workout in Fitness.",
+      "pro2": false,
+      "pro3": true,
+      "requires": "Pro 3 on iOS 26 or later.",
+      "iphoneXR_iOS18": "no",
+      "iphoneXR_note": "Requires iOS 26.",
+      "intelMac_macOS26": "no",
+      "intelMac_note": "iPhone feature.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/track-heart-rate-workouts-airpods-pro-3-dev1b40fb47d/27/web/27",
+        "https://support.apple.com/en-us/123184"
+      ]
+    },
+    {
+      "id": "force-sensor-press-timing",
+      "title": "Press speed and press-and-hold duration",
+      "category": "Controls",
+      "summary": "Accessibility settings that adjust how quickly you must press the stem for multi-press actions and how long a hold must last.",
+      "how": "Settings > Accessibility > AirPods > Press Speed and Press and Hold Duration. Mac: System Settings > Accessibility > Audio.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Available for Pro 2 and Pro 3 on iPhone, iPad, Mac and Apple TV per the guide.",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "Minimum iOS not stated.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Mac path listed.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/change-forcesensor-or-button-settings-dev68116dd52/27/web/27"
+      ]
+    },
+    {
+      "id": "sound-effects-volume",
+      "title": "Sound effects volume",
+      "category": "Controls",
+      "summary": "Adjusts the volume of AirPods sound effects, such as the chime when you put them in and low battery alerts.",
+      "how": "Settings > Accessibility > AirPods, then adjust the sound effects volume. Mac: System Settings > Accessibility > Audio.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Not stated.",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "Minimum iOS not stated.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Mac path listed.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/adjust-the-volume-of-sound-effects-dev33d32b86b/27/web/27"
+      ]
+    },
+    {
+      "id": "hearing-aid-battery-transparency",
+      "title": "Hearing Aid battery life in Transparency",
+      "category": "Battery and case",
+      "summary": "Apple says Pro 3 gives up to 10 hours of listening in Transparency with the Hearing Aid feature on, 4 hours more than Pro 2 (about 6 hours), and 67% more battery.",
+      "how": "Turn on Hearing Aid (see the Hearing Aid entry).",
+      "pro2": true,
+      "pro3": true,
+      "requires": "Hearing Aid feature (iOS 18 or later on iPhone).",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "Hearing Aid is supported on iOS 18.1 and later.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Hearing Aid on Mac listed.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/airpods-pro/",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "id": "pro3-sensors-and-mics",
+      "title": "Dual beamforming and inward microphones",
+      "category": "Microphone and calls",
+      "summary": "Pro 3 has dual beamforming microphones, an inward-facing microphone, a skin-detect sensor, and motion and speech accelerometers. Apple's comparison does not list the full Pro 2 sensor set in this run.",
+      "how": "Hardware; used by Voice Isolation, Adaptive EQ and heart-rate sensing.",
+      "pro2": false,
+      "pro3": true,
+      "requires": "Pro 3 hardware.",
+      "iphoneXR_iOS18": "unverified",
+      "iphoneXR_note": "Hardware; the iOS requirement for the features that use it is covered in those entries.",
+      "intelMac_macOS26": "unverified",
+      "intelMac_note": "Hardware.",
+      "poland": "yes",
+      "sources": [
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "id": "personalized-spatial-audio-sync",
+      "title": "Personalized Spatial Audio sync across devices",
+      "category": "Spatial audio",
+      "summary": "The Spatial Audio profile syncs across Apple devices signed into the same Apple Account, including iOS, iPadOS, macOS and tvOS.",
+      "how": "Automatic once the profile is created on iPhone.",
+      "pro2": true,
+      "pro3": true,
+      "requires": "iOS 16, iPadOS 16.1, macOS 13, tvOS 16 or later (Apple).",
+      "iphoneXR_iOS18": "yes",
+      "iphoneXR_note": "iOS 18 is newer than the iOS 16 baseline Apple cites.",
+      "intelMac_macOS26": "yes",
+      "intelMac_note": "Sync to Mac listed for macOS 13 or later.",
+      "poland": "yes",
+      "sources": [
+        "https://support.apple.com/guide/airpods/control-spatial-audio-and-head-tracking-dev00eb7e0a3/27/web/27",
+        "https://support.apple.com/102469"
+      ]
+    }
+  ],
+  "differences": [
+    {
+      "aspect": "Active Noise Cancellation strength",
+      "pro2": "Apple's baseline. Apple compares Pro 3 to Pro 2 and states the numbers below.",
+      "pro3": "Apple: removes up to 2x more unwanted noise than AirPods Pro 2 (IEC 60268-24 test); up to 4x more than original AirPods Pro.",
+      "sources": [
+        "https://www.apple.com/airpods-pro/",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "aspect": "Battery, earbuds with ANC",
+      "pro2": "Up to 6 hours listening with ANC on (Apple compare table); 5.5 hours with Spatial Audio and head tracking.",
+      "pro3": "Up to 8 hours with ANC on; 7.5 hours with Spatial Audio and head tracking (Apple: 2 hours more than Pro 2).",
+      "sources": [
+        "https://www.apple.com/airpods-pro/compare/",
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://www.apple.com/airpods-pro/"
+      ]
+    },
+    {
+      "aspect": "Battery, Transparency with Hearing Aid",
+      "pro2": "About 6 hours (derived from Apple's '4 hours more' and '67% more' comparisons, not a direct Apple figure).",
+      "pro3": "Up to 10 hours listening in Transparency with Hearing Aid on (Apple).",
+      "sources": [
+        "https://www.apple.com/airpods-pro/",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "aspect": "Battery with case",
+      "pro2": "Unverified figure for listening with ANC; Apple's comparison table lists several rows that could not be assigned reliably in this run.",
+      "pro3": "Up to 24 hours of listening with ANC enabled, with the MagSafe USB-C case (Apple).",
+      "sources": [
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://www.apple.com/airpods-pro/compare/"
+      ]
+    },
+    {
+      "aspect": "Five-minute quick charge",
+      "pro2": "Unverified in this run.",
+      "pro3": "5 minutes in the case gives around 1 hour of listening (Apple).",
+      "sources": [
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "aspect": "Heart-rate sensor",
+      "pro2": "No heart-rate sensor; heart-rate sensing is a Pro 3 feature per Apple's Pro 3 page.",
+      "pro3": "In-ear heart-rate sensors for workouts; iOS 26 required; up to 6.5 hours listening during heart-rate workouts.",
+      "sources": [
+        "https://www.apple.com/airpods-pro/compare/",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "aspect": "Water and sweat resistance",
+      "pro2": "IP54 (Apple comparison table).",
+      "pro3": "IP57 (Apple), for non-water sports and exercise.",
+      "sources": [
+        "https://www.apple.com/airpods-pro/compare/",
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://support.apple.com/en-us/HT210711"
+      ]
+    },
+    {
+      "aspect": "Ear tips",
+      "pro2": "Four sizes: XS, S, M, L.",
+      "pro3": "Five sizes: XXS, XS, S, M, L; tips rotated inward for a more secure fit, with a foam-infused microsphere layer.",
+      "sources": [
+        "https://www.apple.com/airpods-pro/compare/",
+        "https://www.apple.com/airpods-pro/",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "aspect": "Weight (each earbud)",
+      "pro2": "Unverified in this run.",
+      "pro3": "5.55 grams (0.20 ounce) per earbud; case 43.99 grams (Apple).",
+      "sources": [
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "aspect": "Chip",
+      "pro2": "H2 in the earbuds; U1 Ultra Wideband chip in the charging case (Apple comparison table).",
+      "pro3": "H2 in the earbuds; second-generation Ultra Wideband chip in the charging case (Apple).",
+      "sources": [
+        "https://www.apple.com/airpods-pro/compare/",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "aspect": "Precision Finding",
+      "pro2": "Works with iPhone 11 or later (MacRumors).",
+      "pro3": "Apple says range is 1.5x greater than Pro 2; expanded Precision Finding needs iPhone Air or iPhone 15 or later, excluding iPhone 16e.",
+      "sources": [
+        "https://www.macrumors.com/how-to/use-precision-finding-locate-airpods-pro-2",
+        "https://www.apple.com/airpods-pro/"
+      ]
+    },
+    {
+      "aspect": "Charging case",
+      "pro2": "USB-C case with MagSafe, Qi and Apple Watch charger support, speaker and lanyard loop (compare table, USB-C version). Lightning version: unverified for speaker and lanyard.",
+      "pro3": "MagSafe USB-C case with speaker and lanyard loop; works with MagSafe, Apple Watch, Qi-certified and USB-C chargers (Apple).",
+      "sources": [
+        "https://www.apple.com/airpods-pro/compare/",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "aspect": "Microphones and sensors",
+      "pro2": "Sensor set not fully extracted from the comparison table in this run; no heart-rate sensor.",
+      "pro3": "Dual beamforming microphones, inward-facing microphone, skin-detect sensor, motion and speech accelerometers, heart-rate sensor (Apple).",
+      "sources": [
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://www.apple.com/airpods-pro/compare/"
+      ]
+    },
+    {
+      "aspect": "Spatial Audio head tracking",
+      "pro2": "Personalized Spatial Audio with head tracking (Apple guide).",
+      "pro3": "Personalized Spatial Audio with dynamic head tracking (Apple).",
+      "sources": [
+        "https://support.apple.com/guide/airpods/control-spatial-audio-and-head-tracking-dev00eb7e0a3/27/web/27",
+        "https://www.apple.com/airpods-pro/"
+      ]
+    },
+    {
+      "aspect": "Adaptive EQ",
+      "pro2": "Not listed by Apple.",
+      "pro3": "Real-time tuning with inward microphones (Apple).",
+      "sources": [
+        "https://www.apple.com/airpods-pro/"
+      ]
+    },
+    {
+      "aspect": "Case speaker and Find My",
+      "pro2": "Play Sound from the case is in Apple's guide for Pro 2; iOS version unverified.",
+      "pro3": "Case speaker; Apple's footnote says Find My functionality needs iOS 27 or later.",
+      "sources": [
+        "https://support.apple.com/guide/airpods/find-your-airpods-dev8e8b93d71/27/web/27",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "aspect": "Live Translation",
+      "pro2": "Supported with iPhone 15 Pro or later on iOS 26 with Apple Intelligence (Apple guide, beta).",
+      "pro3": "Supported with the same requirements (beta).",
+      "sources": [
+        "https://support.apple.com/guide/airpods/translate-in-person-conversations-dev9c215ca94/27/web/27",
+        "https://www.apple.com/airpods-pro/specs/"
+      ]
+    },
+    {
+      "aspect": "Price",
+      "pro2": "Unverified in this run.",
+      "pro3": "US$249 list price per 9to5Mac's deal listing (US$219 sale price).",
+      "sources": [
+        "https://9to5mac.com/2025/11/20/ios-26-gave-airpods-pro-seven-feature-upgrades-heres-whats-new/"
+      ]
+    },
+    {
+      "aspect": "Siri trigger",
+      "pro2": "'Hey Siri' or 'Siri' (Apple guide).",
+      "pro3": "'Hey Siri' or 'Siri' (Apple guide).",
+      "sources": [
+        "https://support.apple.com/guide/airpods/use-siri-devc2c0f438a/27/web/27"
+      ]
+    }
+  ]
+}

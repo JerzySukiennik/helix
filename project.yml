@@ -1,0 +1,76 @@
+name: Helix
+options:
+  deploymentTarget:
+    iOS: "18.0"
+    macOS: "15.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1"
+    CURRENT_PROJECT_VERSION: "1"
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    GENERATE_INFOPLIST_FILE: NO
+targets:
+  Helix:
+    type: application
+    platform: iOS
+    scheme: {}
+    sources:
+      - path: Shared
+      - path: iOS/Sources
+      - path: iOS/Assets.xcassets
+      - path: Resources
+        buildPhase: resources
+    settings:
+      base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        PRODUCT_BUNDLE_IDENTIFIER: fun.gzowo.helix
+        PRODUCT_NAME: Helix
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+    info:
+      path: iOS/Info.plist
+      properties:
+        CFBundleDisplayName: Helix
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIUserInterfaceStyle: Dark
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        ITSAppUsesNonExemptEncryption: false
+        UIBackgroundModes: [audio]
+        NSMotionUsageDescription: Helix reads the motion sensors in your AirPods to follow your head.
+        NSBluetoothAlwaysUsageDescription: Helix reads battery and status that your AirPods broadcast over Bluetooth.
+        NSMicrophoneUsageDescription: Helix records short clips to compare the AirPods microphone with the iPhone microphone.
+        NSLocalNetworkUsageDescription: Helix connects to Helix on your Mac over the same Wi-Fi network.
+        NSBonjourServices: [_helix._tcp]
+  HelixMac:
+    type: application
+    platform: macOS
+    scheme: {}
+    sources:
+      - path: Shared
+      - path: macOS/Sources
+      - path: macOS/Assets.xcassets
+      - path: Resources
+        buildPhase: resources
+    settings:
+      base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        PRODUCT_BUNDLE_IDENTIFIER: fun.gzowo.helix.mac
+        PRODUCT_NAME: Helix
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: Apple Development
+        ENABLE_HARDENED_RUNTIME: NO
+    info:
+      path: macOS/Info.plist
+      properties:
+        CFBundleDisplayName: Helix
+        LSMinimumSystemVersion: "15.0"
+        LSApplicationCategoryType: public.app-category.music
+        NSMotionUsageDescription: Helix reads the motion sensors in your AirPods to follow your head.
+        NSBluetoothAlwaysUsageDescription: Helix reads battery and status from your AirPods and switches their listening mode.
+        NSMicrophoneUsageDescription: Helix records short clips to test the AirPods microphone.
+        NSLocalNetworkUsageDescription: Helix connects to Helix on your iPhone over the same Wi-Fi network.
+        NSBonjourServices: [_helix._tcp]
